@@ -1,16 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T19:24:55.499Z",
+  "fetchedAt": "2026-12-20T19:41:14.742Z",
   "categories": [
-    {
-      "id": "UL_kwDOBawuZ84Ai3-g",
-      "name": "Web & Agent",
-      "slug": "web-agent",
-      "repositories": [
-        "bexino/sched",
-        "bexino/prompt",
-        "bexino/bexino.github.io"
-      ]
-    },
     {
       "id": "UL_kwDOBawuZ84Ai3-a",
       "name": "Linux",
@@ -18,7 +8,7 @@
       "repositories": [
         "bexino/magicbook14_fixed",
         "bexino/oh-my-rime-config",
-        "bexino/qqmusic-linux-fix"
+        "bexino/gbOS86-honor-PTL"
       ]
     },
     {
@@ -29,7 +19,18 @@
         "bexino/userdata-changer",
         "bexino/FTP-Silver",
         "bexino/MrsLiusSon",
-        "bexino/napa-pdf"
+        "bexino/napa-pdf",
+        "bexino/gbOS86-honor-PTL"
+      ]
+    },
+    {
+      "id": "UL_kwDOBawuZ84Ai3-g",
+      "name": "Web & Agent",
+      "slug": "web-agent",
+      "repositories": [
+        "bexino/sched",
+        "bexino/prompt",
+        "bexino/bexino.github.io"
       ]
     },
     {
@@ -42,27 +43,6 @@
     }
   ],
   "repositories": {
-    "bexino/sched": {
-      "name": "sched",
-      "fullName": "bexino/sched",
-      "description": "值日分配系统。",
-      "homepageUrl": "https://bexino.github.io/sched/",
-      "hasReleases": false
-    },
-    "bexino/prompt": {
-      "name": "prompt",
-      "fullName": "bexino/prompt",
-      "description": "静态提示词浏览站点。",
-      "homepageUrl": "https://bexino.github.io/prompt/",
-      "hasReleases": false
-    },
-    "bexino/bexino.github.io": {
-      "name": "bexino.github.io",
-      "fullName": "bexino/bexino.github.io",
-      "description": "Personal Homepage: 个人主页。",
-      "homepageUrl": "https://bexino.github.io/",
-      "hasReleases": false
-    },
     "bexino/magicbook14_fixed": {
       "name": "magicbook14_fixed",
       "fullName": "bexino/magicbook14_fixed",
@@ -77,12 +57,12 @@
       "homepageUrl": null,
       "hasReleases": true
     },
-    "bexino/qqmusic-linux-fix": {
-      "name": "qqmusic-linux-fix",
-      "fullName": "bexino/qqmusic-linux-fix",
-      "description": "修复 Flatpak 版 QQ 音乐显示问题。",
+    "bexino/gbOS86-honor-PTL": {
+      "name": "gbOS86-honor-PTL",
+      "fullName": "bexino/gbOS86-honor-PTL",
+      "description": "在荣耀 MagicBook 14 2026 上双启动 gbOS86 的完整实录与可复刻指南。",
       "homepageUrl": null,
-      "hasReleases": true
+      "hasReleases": false
     },
     "bexino/userdata-changer": {
       "name": "userdata-changer",
@@ -111,6 +91,27 @@
       "description": "Add file names to PDF headers in batches: 批量将文件名添加至 PDF 页眉。",
       "homepageUrl": null,
       "hasReleases": true
+    },
+    "bexino/sched": {
+      "name": "sched",
+      "fullName": "bexino/sched",
+      "description": "值日分配系统。",
+      "homepageUrl": "https://bexino.github.io/sched/",
+      "hasReleases": false
+    },
+    "bexino/prompt": {
+      "name": "prompt",
+      "fullName": "bexino/prompt",
+      "description": "静态提示词浏览站点。",
+      "homepageUrl": "https://bexino.github.io/prompt/",
+      "hasReleases": false
+    },
+    "bexino/bexino.github.io": {
+      "name": "bexino.github.io",
+      "fullName": "bexino/bexino.github.io",
+      "description": "Personal Homepage: 个人主页。",
+      "homepageUrl": "https://bexino.github.io/",
+      "hasReleases": false
     },
     "bexino/sonnet": {
       "name": "sonnet",
