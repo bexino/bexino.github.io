@@ -1,7 +1,7 @@
-<!-- fetchedAt: 2026-12-21T22:47:03.447Z -->
-# Hi there 👋,<br>I called myself `Benito Fu`🤗.
+<!-- fetchedAt: 2026-12-22T21:09:57.907Z -->
+# Hi there 👋,<br>I'm `bexino`🤗.
 
-> A.K.A. `beixin`, `bexino`.
+> A.K.A. `beixin`, `bexíno`.
 
 - 📖 Currently studying STEM;
 - 📚 Committed to academic improvement.
