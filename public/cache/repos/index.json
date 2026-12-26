@@ -1,6 +1,18 @@
 {
-  "fetchedAt": "2026-12-25T20:59:15.187Z",
+  "fetchedAt": "2026-12-26T19:47:47.208Z",
   "categories": [
+    {
+      "id": "UL_kwDOBawuZ84Ai3-g",
+      "name": "Web & Agent",
+      "slug": "web-agent",
+      "repositories": [
+        "bexino/sched",
+        "bexino/prompt",
+        "bexino/bexino.github.io",
+        "bexino/Sergio-Sans-SC",
+        "bexino/Geist-Sans-Playground"
+      ]
+    },
     {
       "id": "UL_kwDOBawuZ84Ai3-a",
       "name": "Linux",
@@ -24,16 +36,6 @@
       ]
     },
     {
-      "id": "UL_kwDOBawuZ84Ai3-g",
-      "name": "Web & Agent",
-      "slug": "web-agent",
-      "repositories": [
-        "bexino/sched",
-        "bexino/prompt",
-        "bexino/bexino.github.io"
-      ]
-    },
-    {
       "id": "UL_kwDOBawuZ84Ai3-t",
       "name": "Contribute",
       "slug": "contribute",
@@ -43,6 +45,41 @@
     }
   ],
   "repositories": {
+    "bexino/sched": {
+      "name": "sched",
+      "fullName": "bexino/sched",
+      "description": "值日分配系统。",
+      "homepageUrl": "https://bexino.github.io/sched/",
+      "hasReleases": false
+    },
+    "bexino/prompt": {
+      "name": "prompt",
+      "fullName": "bexino/prompt",
+      "description": "静态提示词浏览站点。",
+      "homepageUrl": "https://bexino.github.io/prompt/",
+      "hasReleases": false
+    },
+    "bexino/bexino.github.io": {
+      "name": "bexino.github.io",
+      "fullName": "bexino/bexino.github.io",
+      "description": "Personal Homepage: 个人主页。",
+      "homepageUrl": "https://bexino.github.io/",
+      "hasReleases": false
+    },
+    "bexino/Sergio-Sans-SC": {
+      "name": "Sergio-Sans-SC",
+      "fullName": "bexino/Sergio-Sans-SC",
+      "description": "🍃 Sergio Sans SC — 类更纱黑体（Sarasa Gothic）中英混排可变字体：中文思源黑体 SC + 西文 Geist + Inter 兜底；MiSans 同域 wght 150–700；适配小米 MTZ。",
+      "homepageUrl": null,
+      "hasReleases": true
+    },
+    "bexino/Geist-Sans-Playground": {
+      "name": "Geist-Sans-Playground",
+      "fullName": "bexino/Geist-Sans-Playground",
+      "description": "Geist Sans OpenType playground (single-page HTML, 11 stylistic sets, 13 OpenType features, EN/ZH, three font sources)",
+      "homepageUrl": "https://bexino.github.io/Geist-Sans-Playground/",
+      "hasReleases": false
+    },
     "bexino/magicbook14_fixed": {
       "name": "magicbook14_fixed",
       "fullName": "bexino/magicbook14_fixed",
@@ -91,27 +128,6 @@
       "description": "Add file names to PDF headers in batches: 批量将文件名添加至 PDF 页眉。",
       "homepageUrl": null,
       "hasReleases": true
-    },
-    "bexino/sched": {
-      "name": "sched",
-      "fullName": "bexino/sched",
-      "description": "值日分配系统。",
-      "homepageUrl": "https://bexino.github.io/sched/",
-      "hasReleases": false
-    },
-    "bexino/prompt": {
-      "name": "prompt",
-      "fullName": "bexino/prompt",
-      "description": "静态提示词浏览站点。",
-      "homepageUrl": "https://bexino.github.io/prompt/",
-      "hasReleases": false
-    },
-    "bexino/bexino.github.io": {
-      "name": "bexino.github.io",
-      "fullName": "bexino/bexino.github.io",
-      "description": "Personal Homepage: 个人主页。",
-      "homepageUrl": "https://bexino.github.io/",
-      "hasReleases": false
     },
     "bexino/sonnet": {
       "name": "sonnet",
