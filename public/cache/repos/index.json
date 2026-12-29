@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:20:40.889Z",
+  "fetchedAt": "2026-12-29T21:57:38.925Z",
   "categories": [
     {
       "id": "UL_kwDOBawuZ84Ai3-g",
@@ -10,7 +10,8 @@
         "bexino/prompt",
         "bexino/bexino.github.io",
         "bexino/Sergio-Sans-SC",
-        "bexino/Geist-Sans-Playground"
+        "bexino/Geist-Sans-Playground",
+        "bexino/Sergio-Landing"
       ]
     },
     {
@@ -78,6 +79,13 @@
       "fullName": "bexino/Geist-Sans-Playground",
       "description": "Geist Sans OpenType playground (single-page HTML, 11 stylistic sets, 13 OpenType features, EN/ZH, three font sources)",
       "homepageUrl": "https://bexino.github.io/Geist-Sans-Playground/",
+      "hasReleases": false
+    },
+    "bexino/Sergio-Landing": {
+      "name": "Sergio-Landing",
+      "fullName": "bexino/Sergio-Landing",
+      "description": "Sergio Sans SC（切科黑体）双语落地页",
+      "homepageUrl": null,
       "hasReleases": false
     },
     "bexino/magicbook14_fixed": {
